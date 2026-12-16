@@ -4,7 +4,7 @@
 * 🛠️ Scaled multiple full-stack apps with [Next](https://nextjs.org/), [TypeScript](http://typescriptlang.org/), [AWS](https://aws.amazon.com/).
 * 💼 Work History: 5 years of work ex. with 3 years at [JP Morgan](https://www.jpmorganchase.com/) in Full Stack Web Development.
 * ✍️ I write tech blogs on [Dev Community](https://dev.to/shreyastaware), [Hashnode](https://shreyastaware.hashnode.dev/), and [Hackernoon](https://hackernoon.com/u/shreyastaware).
-* 🖊️ I write blogs on Entrepreneurship, Freelancing, and Corporate Life on [Medium](https://medium.com/@shreyastaware) and blogs on my personal life on [SubStack](shreyastaware.substack.com)
+* 🖊️ I write blogs on Entrepreneurship, Freelancing, and Corporate Life on [Medium](https://medium.com/@shreyastaware) and blogs on my Personal Life on [SubStack](https://shreyastaware.substack.com)
 * 😎 You can also find me frequently vibe-coding, participating in hackathons or reading articles from anywhere and everywhere.
 * 📖 My favourites books to read and re-read are [Steal Like An Artist](https://link.amazon/B02yBecpT) by Austin Kleon, [Cashvertising](https://link.amazon/B01NkHPI3) by Drew Eric Whitman, [Let's Talk Money](https://link.amazon/B0hA7kNbn) by Monika Halan.
 * 📘 I'm also the Author of [15+ Ways to Make Money Online](https://shreyastaware.me/ebook) – you can read it for FREE for a limited time!
