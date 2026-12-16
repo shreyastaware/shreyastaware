@@ -2,10 +2,10 @@
 
 * 💻 Adept in the latest AI Concepts ([Prompt Engineering](https://www.promptingguide.ai/), [MCPs](https://modelcontextprotocol.io/), Setting up [Agentic Workflows](https://www.ibm.com/think/topics/agentic-workflows)), AI tools & IDEs ([Gemini Code-Assist](https://codeassist.google/), [Cursor](http://cursor.com/), [Claude](http://claude.ai/), [Kiro](https://kiro.dev/pricing/), [Warp](https://www.warp.dev/pricing), [Copilot](https://github.com/features/copilot/plans?cft=copilot_li.features_copilot)).
 * 🛠️ Scaled multiple full-stack apps with [Next](https://nextjs.org/), [TypeScript](http://typescriptlang.org/), [AWS](https://aws.amazon.com/).
-* 💼 Work History: 4 years of work ex. with 3 years at [JP Morgan](https://www.jpmorganchase.com/) in Full Stack Web Development.
+* 💼 Work History: 5 years of work ex. with 3 years at [JP Morgan](https://www.jpmorganchase.com/) in Full Stack Web Development.
 * ✍️ I write tech blogs on [Dev Community](https://dev.to/shreyastaware), [Hashnode](https://shreyastaware.hashnode.dev/), and [Hackernoon](https://hackernoon.com/u/shreyastaware).
 * 😎 You can also find me frequently vibe-coding, participating in hackathons or reading articles from anywhere and everywhere.
-* 📖 Currently, I'm reading [Computer Systems](https://www.amazon.in/Computer-Systems-Programmers-Randal-Bryant/dp/013409266X) by Bryant and O'Hallaron.
+* 📖 My favourites books to read and re-read are [Steal Like An Artist](https://link.amazon/B02yBecpT) by Austin Kleon, [Cashvertising](https://link.amazon/B01NkHPI3) by Drew Eric Whitman, [Let's Talk Money](https://link.amazon/B0hA7kNbn) by Monika Halan.
 * 🤝🏽 I’m looking to collaborate on open source projects.
 * 💬 Ping me about anything. Always happy to help! ✋
 * 📫 How to reach me: shreyastaware.work@gmail.com 
@@ -13,8 +13,17 @@
 
 ---
 
-### Recent Work (October, 2025):
+### Side Projects:
 
+* Built [ClawsDirectory](https://clawsdirectory.com/) - a repository of developer tools, agent skills, plugins, MCPs, and github repositories.
+* Created [ThreeCal](https://threecal.com/) - a pre-paid appointment booking and calendar sharing app for lawyers, doctors, and consultants.
+* Created [Mumbai Social Network](https://mumbaisocialnetwork.com) - a platform where diverse group of like-minded people can connect and meet offline.
+* Built [Hermi](https://hermi.app) - a mobile app to create thought experiments and make critical decisions.
+* Built [SubSync](https://shreyastaware.me/subsync) - a FREE chrome extension to add subtitles to local videos loaded in the browser.
+
+### Old/ Archived Projects:
+
+* Built [Insurance Khareedo Online](https://insurancekhareedo.online) - an AI-based Insurance platform that avoids human bias in deciding insurance claims.
 * Built [AI Fitness Coach](https://github.com/shreyastaware/ai_fitness_coach) - an AI Voice Agent to answer your fitness & nutrition queries on the fly.
 * Built an Automation for freelancers to automatically reply to emails once work is done: [Smart Email Response System](https://github.com/shreyastaware/smart-email-response-system)
 * An App that converts your Mood to Music: [Mood2Music](https://github.com/shreyastaware/Mood2Music)
