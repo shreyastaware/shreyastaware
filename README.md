@@ -8,6 +8,8 @@
 * 😎 You can also find me frequently vibe-coding, participating in hackathons or reading articles from anywhere and everywhere.
 * 📖 My favourites books to read and re-read are [Steal Like An Artist](https://link.amazon/B02yBecpT) by Austin Kleon, [Cashvertising](https://link.amazon/B01NkHPI3) by Drew Eric Whitman, [Let's Talk Money](https://link.amazon/B0hA7kNbn) by Monika Halan.
 * 📘 I'm also the Author of [15+ Ways to Make Money Online](https://shreyastaware.me/ebook) – you can read it for FREE for a limited time!
+* 🧑‍💼 If you're looking for a job and want to write mass cold emails to recruiters, I've created an email marketing automation that will save you time and effort – [Email Marketing Automation](https://shreyastaware.me/email-marketing-automation)
+* 📟 If you'd like to book a call with me, you can find a booking link here: [Consultation Link](https://topmate.io/shreyastaware)
 * 🤝🏽 I’m looking to collaborate on open source projects.
 * 💬 Ping me about anything. Always happy to help! ✋
 * 📫 How to reach me: shreyastaware.work@gmail.com 
